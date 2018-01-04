@@ -72,6 +72,10 @@ npm install webpack-dev-server --save-dev //安装到当前项目
 13.	CommonsChunkPlugin：提取 chunks 之间共享的通用模块
 
 
+基本概念：chunk、loader、plugin
+代码分割：CommonsChunkPlugin去重、懒加载
+
+
 //引入两个模块在后面用，path用来解析路径，webpack用来使用内置的一些模块
 var path = require('path');
 var webpack = require('webpack');
